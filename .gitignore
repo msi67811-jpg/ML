@@ -188,5 +188,8 @@ pip-selfcheck.json
 data/
 *.db
 *.png
+/cachedir
+/models
+ml_venv/
 
 # End of https://www.toptal.com/developers/gitignore/api/python,venv
